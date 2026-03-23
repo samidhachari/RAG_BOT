@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# DB
+CHROMA_PROJECT_DB/
+
+# Mac
+.DS_Store
+
+# venv
+venv/
